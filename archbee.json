@@ -1,7 +1,7 @@
 {
   "$schema": "https://api.archbee.com/git-config-schema",
   "name": "Tool Notes",
-  "docsPath": "guides",
+  "docsPath": "guides/",
   "structure": {
     "assets": "assets",
     "docsTree": [
@@ -10,7 +10,8 @@
         "isCategory": true,
         "children": [
           {
-            "path": "index.md"
+            "path": "index.mdx",
+            "children": []
           }
         ]
       }
