@@ -19,7 +19,12 @@
                     },
                     {
                         "title": "Free Digital Marketing Tools",
-                        "path": "guides/free-digital-marketing-tools-69.mdx"
+                        "path": "free-digital-marketing-tools-69.mdx"
+                    },
+                    {
+                        "title": "Free Digital Marketing Tools",
+                        "path": "free-digital-marketing-tools-70.mdx",
+                        "children": []
                     }
                 ]
             }
@@ -30,7 +35,7 @@
     "docsTree": [
         {
             "title": "Free Digital Marketing Tools",
-            "path": "guides/free-digital-marketing-tools-68.md"
+            "path": "free-digital-marketing-tools-68.md"
         }
     ]
 }
