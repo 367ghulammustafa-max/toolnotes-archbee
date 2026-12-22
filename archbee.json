@@ -1,26 +1,32 @@
 {
-  "$schema": "https://api.archbee.com/git-config-schema",
-  "name": "Tool Notes",
-  "docsPath": "guides/",
-  "structure": {
-    "assets": "assets",
-    "docsTree": [
-      {
-        "categoryName": "Guides",
-        "isCategory": true,
-        "children": [
-          {
-            "path": "index.mdx",
-            "children": []
-          },
-          {
-            "path": "free-digital-marketing-tools-67.mdx",
-            "children": []
-          }
+    "$schema": "https://api.archbee.com/git-config-schema",
+    "name": "Tool Notes",
+    "docsPath": "guides/",
+    "structure": {
+        "assets": "assets",
+        "docsTree": [
+            {
+                "categoryName": "Guides",
+                "isCategory": true,
+                "children": [
+                    {
+                        "path": "index.mdx",
+                        "children": []
+                    },
+                    {
+                        "path": "free-digital-marketing-tools-67.mdx",
+                        "children": []
+                    }
+                ]
+            }
         ]
-      }
+    },
+    "publishSpace": true,
+    "autoMerge": true,
+    "docsTree": [
+        {
+            "title": "Free Digital Marketing Tools",
+            "path": "guides/free-digital-marketing-tools-68.md"
+        }
     ]
-  },
-  "publishSpace": true,
-  "autoMerge": true
 }
